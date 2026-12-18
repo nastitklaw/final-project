@@ -67,12 +67,12 @@ body {
 }
 .header__container {
 display: flex;
-justify-content: space-between;
 align-items: center;
 }
 .header nav {
 	display: flex;
 	gap: 65px;
+	margin: 0 auto;
 }
 .header img {
 width: 60px;
@@ -129,11 +129,12 @@ height: 60px;
 .popular__card {
 	background-color: var(--muted-bg);
 	display: flex;
-	padding: 20px;
+	padding: 40px 140px 40px 70px ;
 	margin-bottom: 40px;
 	flex:1;
 	align-items: center;
 	justify-content: space-between;
+
 }
 .popular__card-content {
 	display: flex;
@@ -141,9 +142,12 @@ height: 60px;
 	align-items: start;
 }
 .popular__btn{
-	background-color: var(--primary-bg);
 	padding: 15px 30px;
 	border-radius: 5px;
+	border: 1px solid var(--dark-bg);
+	font-size: 20px;
+	text-transform: capitalize;
+	font-family: "Raleway";
 }
 
 .flavors {
@@ -173,44 +177,47 @@ height: 60px;
 }
 
 .contact {
-	padding: 40px 0;
+	padding: 100px 0;
+
 }
 .contact__list {
 	display: flex;
-	justify-content: space-between;
 	align-items: center;
 	gap: 20px;
 }
 .card {
-	background-color: var(--muted-bg);
+	background-color: var(--primary-bg);
 	display: flex;
-	padding: 20px 10px;
-	margin-bottom: 40px;
+	flex-direction: column;
+	padding: 30px 35px 53px;
 	flex:1;
-	
-}
-
-.contact__card-red {
-	background-color: var(--accent-red);
-}
-.contact__title-red {
-	color: var(--secondary-text);
-	font-size: 32px;
 	align-items: center;
-	margin-bottom: 25px;
-}
-.red {
-	color: var(--secondary-text);
-	align-items: center;
+	font-size: 24px;
+	text-align: center;
+	transition: background-color 0.25s ease-out,
+	color 0.25s ease-out ;
+	border-radius: 10px;
+	box-shadow: 0 0 17px rgba(0,0,0, 0.25);
 }
 .contact__title {
 	color: var(--accent-red);
 	font-size: 32px;
 	margin-bottom: 25px;
+	transition: color 0.25s ease-out ;
 }
 .contact img {
 	margin-bottom: 40px;
+	max-width: 100px;
 }
+
+.card:hover {
+	background-color: var(--accent-red);
+	color: var(--secondary-text);
+}
+.card:hover .contact__title {
+	color: var(--secondary-text);
+}
+
 
 .footer {
 	background-color: var(--dark-bg);
